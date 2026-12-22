@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" fill="none" stroke="#c9a36a" stroke-width="1.2">
+  <!-- 바깥 원 (아래가 열림) -->
+  <path d="M122 236.38 A110 110 0 1 1 178 236.38"/>
+  <!-- 안쪽 원 -->
+  <path d="M122 230.16 A104 104 0 1 1 178 230.16" stroke-opacity=".6"/>
+  <!-- 양쪽 세로선: 두 원의 끝을 받아 아래로 -->
+  <path d="M122 229.5 V290 M178 229.5 V290"/>
+</svg>
