@@ -94,7 +94,7 @@ button{font-family:inherit}
 .kv-8{position:absolute;z-index:2;left:0;right:0;bottom:calc(var(--u) * -2.2);display:flex;flex-direction:column;align-items:center}
 .kv-8::before{content:"";position:absolute;z-index:-1;left:50%;top:64%;width:calc(var(--u) * 66);height:50%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(0,0,0,.8) 0%,rgba(0,0,0,.65) 40%,rgba(0,0,0,.3) 72%,rgba(0,0,0,0) 100%);pointer-events:none}
 .kv-8::after{content:"";position:absolute;z-index:-1;left:50%;top:22%;width:calc(var(--u) * 58);height:46%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(0,0,0,.6) 0%,rgba(0,0,0,.45) 45%,rgba(0,0,0,.18) 75%,rgba(0,0,0,0) 100%);pointer-events:none}
-.kv-9{width:calc(var(--u) * 35);height:auto;max-width:none;filter:drop-shadow(0 2px 4px rgba(0,0,0,.75)) drop-shadow(0 0 16px rgba(0,0,0,.55));animation:fadeUp .8s ease .2s both}
+.kv-9{width:calc(var(--u) * 30);height:auto;max-width:none;filter:drop-shadow(0 2px 4px rgba(0,0,0,.75)) drop-shadow(0 0 16px rgba(0,0,0,.55));animation:fadeUp .8s ease .2s both}
 .kv-10{position:relative;margin:calc(var(--u) * 1.6) 0 0;padding:calc(var(--u) * .7) calc(var(--u) * 3.2);font-family:'SunBatang','Noto Serif KR',serif;font-weight:700;font-size:calc(var(--u) * 1.45);line-height:1.4;letter-spacing:-.01em;color:#f3e6cf;text-shadow:0 1px 3px rgba(0,0,0,.6);white-space:nowrap;animation:fadeUp .8s ease .32s both}
 .kv-10::before,.kv-10::after,.kv-19::before,.kv-19::after{content:"";position:absolute;left:0;right:0;height:1px;background:linear-gradient(90deg,rgba(201,163,106,0) 0%,rgba(201,163,106,.85) 50%,rgba(201,163,106,0) 100%)}
 .kv-10::before,.kv-19::before{top:0}.kv-10::after,.kv-19::after{bottom:0}
@@ -106,7 +106,7 @@ button{font-family:inherit}
 .kv-15{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
 .kv-16{position:absolute;left:0;right:0;bottom:0;width:100%;height:60%;pointer-events:none;display:block}
 .kv-17{position:relative;z-index:2;margin-top:-24vw;padding:22vw 0 48px;background:linear-gradient(180deg,rgba(14,13,12,0) 6vw,rgba(14,13,12,.85) 15vw,#0e0d0c 24vw);display:flex;flex-direction:column;align-items:center;gap:14px;overflow:hidden}
-.kv-18{width:min(90vw,450px);max-width:none;height:auto;margin:-6vw 0 0}
+.kv-18{width:min(84vw,420px);max-width:none;height:auto;margin:-6vw 0 0}
 .kv-19{position:relative;margin:0;padding:10px 16px;font-family:'SunBatang','Noto Serif KR',serif;font-weight:700;font-size:clamp(12px,3.75vw,18px);letter-spacing:-.03em;line-height:1.4;color:#f3e6cf;text-shadow:0 1px 3px rgba(0,0,0,.6);text-align:center;white-space:nowrap}
 .kv-20{padding:0 12px;font-family:'SunBatang','Noto Serif KR',serif;font-weight:700;font-size:clamp(13px,4.1vw,18px);color:#f3e6cf;text-shadow:0 1px 3px rgba(0,0,0,.6);text-align:center;white-space:nowrap}
 .kv-21{width:min(300px,78vw);aspect-ratio:699/137;margin-top:6px;padding:0 0 2px;border:0;background:url(assets/cta.webp) center/100% 100% no-repeat;font-family:'SunBatang','Noto Serif KR',serif;font-weight:700;font-size:20px;color:#f3e6cf;text-shadow:0 1px 2px rgba(0,0,0,.6);cursor:pointer}
@@ -218,11 +218,14 @@ button{font-family:inherit}
 .cp-2{font-family:'SunBatang','Noto Serif KR',serif;font-weight:900;font-size:clamp(22px,2.6vw,32px);line-height:1.3;letter-spacing:-.02em;color:#241a16}
 .cp-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(12px,1.4vw,16px)}
 .cp-4{position:relative;isolation:isolate;background:linear-gradient(180deg,rgba(255,255,255,.72) 0%,rgba(255,255,255,.42) 100%);border:1px solid rgba(190,150,85,.6);box-shadow:0 10px 30px rgba(60,40,30,.06)}
-.cp-5{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:clamp(20px,2.2vw,28px) clamp(20px,2.4vw,30px);background:linear-gradient(180deg,#262626 0%,#2a2a2b 45%,#48484a 100%)}
-.cp-5 .ms-31{position:relative;z-index:0;font-size:14px;padding:8px 24px 10px 19px;background:none}
+.cp-5{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;padding:clamp(20px,2.2vw,28px) clamp(20px,2.4vw,30px);background:linear-gradient(180deg,#262626 0%,#2a2a2b 45%,#48484a 100%)}
+.cp-5 .ms-31{align-self:center;position:relative;z-index:0;font-size:14px;padding:8px 24px 10px 19px;background:none}
 .cp-5 .ms-31::before{content:"";position:absolute;inset:0;z-index:-1;background:url(assets/reward_deco.webp) center/100% 100% no-repeat;filter:brightness(0) invert(.94);opacity:.3}
-.cp-6{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;width:100%}
+.cp-6{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:4px 12px;width:100%}
 .cp-7{margin:0;font-family:'SunBatang','Noto Serif KR',serif;font-size:clamp(20px,1.9vw,24px);font-weight:900;color:#f3e6cf}
+/* 쿠폰 제목 양옆 꽃 장식 */
+.cp-7{display:flex;align-items:center;justify-content:center;gap:clamp(10px,.9vw,14px)}
+.cp-7::before,.cp-7::after{content:"";opacity:.3;flex:none;width:13px;height:13px;background:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 12.4 12.4%27%3E%3Cg fill=%27%23f3e6cf%27%3E%3Ccircle cx=%276.2%27 cy=%272.7%27 r=%272.6%27/%3E%3Ccircle cx=%276.2%27 cy=%279.7%27 r=%272.6%27/%3E%3Ccircle cx=%272.7%27 cy=%276.2%27 r=%272.6%27/%3E%3Ccircle cx=%279.7%27 cy=%276.2%27 r=%272.6%27/%3E%3Ccircle cx=%276.2%27 cy=%276.2%27 r=%272%27/%3E%3C/g%3E%3Ccircle cx=%276.2%27 cy=%276.2%27 r=%271%27 fill=%27%235a4a34%27/%3E%3C/svg%3E") center/contain no-repeat}
 .cp-8{font-family:'SunBatang','Noto Serif KR',serif;font-size:clamp(15px,1.3vw,18px);font-weight:700;color:#e8c48a}
 @media (max-width:768px){.cp-5{align-items:center;text-align:center}.cp-5 .ms-31{align-self:center}.cp-7{font-size:24px}.cp-6{flex-direction:column;align-items:center;justify-content:center;gap:2px}}
 .cp-9{position:relative;list-style:none;margin:0;padding:clamp(22px,2.4vw,32px) clamp(20px,2.4vw,30px) clamp(24px,2.6vw,34px);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2vw,26px) 12px}
@@ -348,6 +351,31 @@ button{font-family:inherit}
 .cu-img img{width:100%;height:auto}
 .cu-note{margin-top:clamp(20px,2vw,28px);text-align:center;font-size:15px;line-height:1.7;color:#b9b0a6}
 .cu-note strong{margin-right:10px;color:#e8c48a;font-weight:700}
+/* 오른쪽 고정 메뉴: 검정 박스 + 현재 위치/마우스 올린 칸을 회색 먹으로 꽉 채움(WebGL, .sn-ink). KV에서는 숨김(.show는 JS가 붙임) */
+.sn{position:fixed;z-index:900;right:0;top:calc(50% + var(--hh,80px) / 2);width:196px;padding:0;background:#141414;border:1px solid #4a4a4a;border-right:0;opacity:0;visibility:hidden;transform:translate(100%,-50%);transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .4s,visibility 0s .5s}
+.sn.show{opacity:1;visibility:visible;transform:translate(0,-50%);transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .4s}
+.sn ul{list-style:none;margin:0;padding:0}
+.sn a{position:relative;isolation:isolate;display:flex;align-items:center;height:48px;padding-left:28px;font-size:15px;font-weight:500;letter-spacing:-.02em;color:#a09a92;text-decoration:none;white-space:nowrap;transition:color .25s}
+.sn a::before{content:"";flex:none;width:6px;height:6px;margin-right:13px;border-radius:50%;background:#57524c;transition:background .25s}
+.sn-ink{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.sn ul{position:relative}
+.sn a::after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#6a6a69,#484847);opacity:0;transition:opacity .3s} /* WebGL이 안 되는 기기용 */
+.sn.gl a::after{display:none}
+.sn a:hover,.sn a:focus-visible{color:#ececea;outline:0}
+.sn a:hover::after,.sn a:focus-visible::after{opacity:.45}
+.sn a.on{color:#fff;font-weight:700;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.sn a.on::before{background:#fff}
+.sn a.on::after{opacity:1}
+/* TOP 버튼 */
+.sn .sn-top{padding-left:69px;border-top:1px solid #333;color:#fff;font-weight:700;letter-spacing:.02em}
+.sn .sn-top::before{display:none}
+.sn-top svg{position:absolute;left:107px;top:50%;width:22px;height:22px;margin-top:-11px;transition:left .5s cubic-bezier(.2,.7,.2,1)}
+@media (max-width:1519px){.sn-top svg{left:20px}.sn:hover .sn-top svg,.sn:focus-within .sn-top svg{left:107px}}
+/* 본문과 겹치는 폭에서는 점만 보이고, 마우스를 올리면 펼쳐짐 */
+@media (max-width:1519px){.sn.show{transform:translate(134px,-50%)}.sn.show:hover,.sn.show:focus-within{transform:translate(0,-50%)}.sn span{opacity:0;transition:opacity .25s}.sn:hover span,.sn:focus-within span{opacity:1}}
+/* 태블릿·모바일(터치 기기 포함)에서는 사용 안 함 */
+@media (max-width:1024px),(hover:none) and (pointer:coarse){.sn{display:none}}
+@media (prefers-reduced-motion:reduce){.sn,.sn.show,.sn a::after{transition:none}}
 </style>
 </head>
 <body>
@@ -380,9 +408,9 @@ button{font-family:inherit}
       <div class="kv-6"></div>
       <img class="kv-logo" src="assets/web/logo_b.webp" alt="연운 로고" width="1280" height="479">
       <div class="kv-8">
-      <img class="kv-9" src="assets/web/title.webp" alt="PC방에서 강호를 누비고, 특별한 보상을 획득하라!" width="3633" height="755">
+      <img class="kv-9" src="assets/web/title2.webp?v=2" alt="PC방에서 강호를 누비고, 15,000 마일리지와 아이템 보상을 획득하라!" width="1600" height="574">
       <p class="kv-10">전 세계 1억 명이 선택한 <em class="kv-hl">‘연운’</em> · TGA 2026 수상작</p>
-      <img class="kv-11" src="assets/date2.webp" alt="12/28(월) ~ 1/24(일) / 피카플레이 회원 대상">
+      <img class="kv-11" src="assets/date3.webp" alt="12/28(월) ~ 1/24(일) | 피카플레이 회원 대상">
       <button class="hv1 kv-12" type="button" onclick="window.open('https://store.steampowered.com/app/3564740/%EC%97%B0%EC%9A%B4/?l=koreana','_blank','noopener')"><span class="cta-label">지금 바로 플레이</span></button>
       </div>
     </div>
@@ -395,9 +423,9 @@ button{font-family:inherit}
       <img class="kv-logo kv-logo-mo" src="assets/web/logo_b.webp" alt="연운 로고" width="1280" height="479">
     </div>
     <div class="kv-17">
-      <img class="kv-18" src="assets/web/title.webp" alt="PC방에서 강호를 누비고, 특별한 보상을 획득하라!" width="3633" height="755">
+      <img class="kv-18" src="assets/web/title2.webp?v=2" alt="PC방에서 강호를 누비고, 15,000 마일리지와 아이템 보상을 획득하라!" width="1600" height="574">
       <p class="kv-19">전 세계 1억 명이 선택한 <em class="kv-hl">‘연운’</em> · TGA 2026 수상작</p>
-      <p class="kv-20">12/28(월) ~ 1/24(일) / 피카플레이 회원 대상</p>
+      <p class="kv-20">12/28(월) ~ 1/24(일) | 피카플레이 회원 대상</p>
       <button class="kv-21" type="button" onclick="window.open('https://store.steampowered.com/app/3564740/%EC%97%B0%EC%9A%B4/?l=koreana','_blank','noopener')"><span class="cta-label">지금 바로 플레이</span></button>
     </div>
    </div>
@@ -554,8 +582,6 @@ button{font-family:inherit}
   </div>
   <div class="ms-topdim" aria-hidden="true"></div>
   <div class="ms-12">
-    <img class="tk ms-13" src="assets/ticket_l.webp" alt="" aria-hidden="true">
-    <img class="tk ms-14" src="assets/ticket_r.webp" alt="" aria-hidden="true">
     <div class="sec-head ms-15">
       <span class="ms-16"><span class="ms-17"></span><span class="ms-18">REWARD</span><span class="ms-19"></span></span>
       <h2 class="ms-20">PC방에서 플레이하고,<br>역대급 혜택을 동시에!</h2>
@@ -581,8 +607,8 @@ button{font-family:inherit}
         <span class="ms-31">연운 전용 게임 쿠폰</span>
         <img class="rw-3 rw-3c" src="assets/web/ticket2.webp" alt="금박 장식이 있는 연운 GAME COUPON" width="728" height="303" loading="lazy">
         <figcaption>
-          <p class="rw-4">웰컴 · 프리미엄 쿠폰</p>
-          <p class="rw-5">1·3회차 지급 · 총 50,000원 상당</p>
+          <p class="rw-4">게임 쿠폰</p>
+          <p class="rw-5">1·3회차 지급</p>
         </figcaption>
       </figure>
     </div>
@@ -604,7 +630,7 @@ button{font-family:inherit}
             <img class="ms-34" src="assets/reward_deco3.webp" alt="" aria-hidden="true">
             <p class="ms-35">5,000M</p>
             
-              <p class="ms-36">+ 20,000원 상당 게임 쿠폰</p>
+              <p class="ms-36">+ 게임 쿠폰</p>
             
           </div>
           <div class="mission-done" data-mission="1" hidden>
@@ -649,9 +675,7 @@ button{font-family:inherit}
           </div>
           <div class="ms-33">
             <img class="ms-34" src="assets/reward_deco3.webp" alt="" aria-hidden="true">
-            <p class="ms-35">30,000원</p>
-            
-              <p class="ms-36">상당 게임 쿠폰</p>
+            <p class="ms-35">게임 쿠폰</p>
             
           </div>
           <div class="mission-done" data-mission="3" hidden>
@@ -668,7 +692,6 @@ button{font-family:inherit}
       <div class="ms-41" aria-hidden="true"></div>
       <span class="sb-c sb-tl" aria-hidden="true"></span><span class="sb-c sb-tr" aria-hidden="true"></span><span class="sb-c sb-bl" aria-hidden="true"></span><span class="sb-c sb-br" aria-hidden="true"></span>
       <p class="ms-42">5,000M + 10,000M <span class="sum-result ms-43">= 총 <span class="ms-44">15,000M</span> 마일리지</span></p>
-      <p class="ms-42">20,000원 + 30,000원 <span class="sum-result ms-43">= 게임 쿠폰 총 <span class="ms-44">50,000원</span> 상당</span></p>
       <p class="ms-45">계정당 1일 1회, 총 3회까지 참여 가능합니다.</p>
     </div>
 
@@ -687,7 +710,7 @@ button{font-family:inherit}
             <div class="ms-40" aria-hidden="true"></div>
             <div class="ms-41" aria-hidden="true"></div>
             <span class="ms-31">1회차 지급</span>
-            <div class="cp-6"><h4 class="cp-7">웰컴 쿠폰</h4><p class="cp-8">20,000원 상당</p></div>
+            <div class="cp-6"><h4 class="cp-7">1회차 쿠폰</h4></div>
           </div>
           <ul class="cp-9">
             <li><img class="cp-10" src="assets/web/i_jmo.webp" alt="" width="173" height="180" loading="lazy"><span class="cp-11">장명옥</span><span class="cp-12">400</span></li>
@@ -703,7 +726,7 @@ button{font-family:inherit}
             <div class="ms-40" aria-hidden="true"></div>
             <div class="ms-41" aria-hidden="true"></div>
             <span class="ms-31">3회차 지급</span>
-            <div class="cp-6"><h4 class="cp-7">프리미엄 쿠폰</h4><p class="cp-8">30,000원 상당</p></div>
+            <div class="cp-6"><h4 class="cp-7">3회차 쿠폰</h4></div>
           </div>
           <ul class="cp-9">
             <li><img class="cp-10" src="assets/web/i_jmo.webp" alt="" width="173" height="180" loading="lazy"><span class="cp-11">장명옥</span><span class="cp-12">400</span></li>
@@ -874,6 +897,20 @@ button{font-family:inherit}
 </section>
 </main>
 
+<nav class="sn" aria-label="페이지 바로가기">
+  <canvas class="sn-ink" aria-hidden="true"></canvas>
+  <ul>
+    <li><a href="#video"><span>영상 소개</span></a></li>
+    <li><a href="#mission"><span>보상 안내</span></a></li>
+    <li><a href="#coupon"><span>쿠폰 구성</span></a></li>
+    <li><a href="#howto"><span>참여 방법</span></a></li>
+    <li><a href="#mileage"><span>마일리지 사용처</span></a></li>
+    <li><a href="#coupon-use"><span>쿠폰 등록</span></a></li>
+    <li><a href="#notice"><span>유의사항</span></a></li>
+  </ul>
+  <a class="sn-top" href="#" aria-label="맨 위로"><span>TOP</span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24" width="24" fill="#FFFFFF" aria-hidden="true"><path d="M11,20V7.82l-5.6,5.6L4,12l8-8l8,8l-1.4,1.42L13,7.82V20H11Z"/></svg></a>
+</nav>
+
 <div id="shareModal" hidden>
   <div class="md-1" role="dialog" aria-modal="true" aria-label="공유하기" data-action="closeShare">
     <div class="md-2" data-action="stop">
@@ -994,6 +1031,101 @@ jQuery(function($){
     });
   };
   var s=document.createElement('script'); s.src='https://www.youtube.com/iframe_api'; document.head.appendChild(s);
+})();
+</script>
+<script>
+/* 오른쪽 메뉴: 클릭하면 해당 영역으로 이동, 스크롤하면 현재 영역 표시 */
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.sn li a')), head=document.querySelector('.hd-1'), nav=document.querySelector('.sn'), lock=0;
+  var secs=links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); });
+  function topOf(el){ // 제목이 헤더 바로 아래에 오도록 하는 위치
+    var hh=head.offsetHeight, t=el.id==='video'?null:el.id==='mission'?el.querySelector('.ms-12 .sec-head'):el.querySelector('.sec-head,.nt-4');
+    if(!t){ var m=Math.min(200,Math.max(72,window.innerWidth*.11)); return el.getBoundingClientRect().top+window.scrollY+m*.5-hh; }
+    var hid=t.classList.contains('sr')&&!t.classList.contains('on')?60:0; // 등장 애니메이션 전 위치 보정
+    return t.getBoundingClientRect().top+window.scrollY-hid-hh-48;
+  }
+  function mark(i){ links.forEach(function(a,k){ a.classList.toggle('on',k===i); if(k===i) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current'); }); }
+  function spy(){
+    nav.classList.toggle('show',window.scrollY>=topOf(secs[0])-window.innerHeight*.45); // 영상 영역부터 표시
+    if(Date.now()<lock) return;
+    var y=window.scrollY+window.innerHeight*.35, cur=-1;
+    secs.forEach(function(el,i){ if(topOf(el)<=y) cur=i; });
+    if(window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-4) cur=secs.length-1;
+    mark(cur);
+  }
+  links.forEach(function(a,i){ a.addEventListener('click',function(e){
+    e.preventDefault(); mark(i); lock=Date.now()+1100;
+    window.scrollTo({top:topOf(secs[i]),behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+    setTimeout(spy,1150);
+  }); });
+  nav.querySelector('.sn-top').addEventListener('click',function(e){ // TOP: 맨 위로
+    e.preventDefault(); lock=0; this.blur();
+    window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  });
+  var q=false; function on(){ if(!q){ q=true; requestAnimationFrame(function(){ q=false; spy(); }); } }
+  window.addEventListener('scroll',on,{passive:true}); window.addEventListener('resize',on); spy();
+})();
+</script>
+<script>
+/* 오른쪽 메뉴 강조: 회색 먹이 칸을 왼쪽부터 쓸고 지나가 꽉 채우고, 벗어나면 먹처럼 풀려 사라짐 (WebGL, 메뉴가 보일 때만 그림) */
+(function(){
+  var nav=document.querySelector('.sn'), cv=nav.querySelector('.sn-ink'), links=[].slice.call(nav.querySelectorAll('a'));
+  var gl=cv.getContext('webgl',{alpha:true,premultipliedAlpha:true,antialias:false}); if(!gl) return;
+  var VS='attribute vec2 a;varying vec2 p;void main(){p=a*.5+.5;gl_Position=vec4(a,0.,1.);}';
+  var FS=[
+  'precision highp float;varying vec2 p;uniform float T,N;uniform vec2 Z;uniform vec3 S;', // Z: 칸 크기(px), N: 칸 번호, S: 채움/진하기/풀림
+  'float h(vec3 q){q=fract(q*.3183099+vec3(.1,.17,.13));q*=17.;return fract(q.x*q.y*q.z*(q.x+q.y+q.z));}',
+  'float n(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);',
+  ' return mix(mix(mix(h(i),h(i+vec3(1,0,0)),f.x),mix(h(i+vec3(0,1,0)),h(i+vec3(1,1,0)),f.x),f.y),',
+  '  mix(mix(h(i+vec3(0,0,1)),h(i+vec3(1,0,1)),f.x),mix(h(i+vec3(0,1,1)),h(i+vec3(1,1,1)),f.x),f.y),f.z);}',
+  'float fbm(vec3 x){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*n(x);x=x*2.03+7.1;a*=.5;}return s/.9375;}',
+  'void main(){',
+  ' vec2 q=vec2(p.x*Z.x,(1.-p.y)*Z.y); float sd=N*5.3+2.;',
+  ' vec2 w=vec2(fbm(vec3(q*.022,T*.16+sd)),fbm(vec3(q*.022+9.,T*.16+sd)))-.5;',      // 천천히 흐르는 먹
+  ' vec2 g=q+w*vec2(46.,20.);',
+  ' vec2 b=q+w*vec2(30.,3.); float br=.6*n(vec3(b.x*.009,b.y*.5,sd))+.4*n(vec3(b.x*.02,b.y*1.2,sd+4.));',    // 붓털 결
+  ' float pool=fbm(vec3(g*vec2(.02,.045),T*.1+sd));',                                 // 먹 고임
+  ' float fr=S.x*(Z.x+120.)-100.*(.65*n(vec3(3.,q.y*.33,sd))+.35*n(vec3(q.x*.05,q.y*.9,sd)));',
+  ' float fill=smoothstep(0.,16.,fr-q.x);',                                           // 갈라진 붓끝이 지나가며 채움
+  ' float D=mix(-.3,1.,S.z);',
+  ' fill*=smoothstep(D,D+.28,fbm(vec3(g*vec2(.03,.06),sd+T*.2)));',                   // 풀리며 사라짐
+  ' float sx=mod(T*62.,Z.x*2.6)-60.;',
+  ' float wet=exp(-pow((q.x-sx-w.y*60.)/38.,2.))*smoothstep(.35,.75,br);',            // 젖은 윤기
+  ' float t=clamp(.04+.92*smoothstep(.28,.72,pool)+.3*(br-.5),0.,1.);',
+  ' vec3 c=mix(vec3(.19,.19,.19),vec3(.47,.47,.465),t)+vec3(.09)*wet;',
+  ' float A=fill*S.y; gl_FragColor=vec4(c*A,A);}'].join('\n');
+  function sh(t,src){ var o=gl.createShader(t); gl.shaderSource(o,src); gl.compileShader(o); return o; }
+  var pr=gl.createProgram(); gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS)); gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS)); gl.linkProgram(pr);
+  if(!gl.getProgramParameter(pr,gl.LINK_STATUS)) return;
+  gl.useProgram(pr); gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());
+  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+  var a=gl.getAttribLocation(pr,'a'), U={}; gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+  ['T','N','Z','S'].forEach(function(k){ U[k]=gl.getUniformLocation(pr,k); });
+  nav.classList.add('gl');
+  cv.addEventListener('webglcontextlost',function(){ nav.classList.remove('gl'); gl=null; });
+  var calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches, last=performance.now(), t0=last;
+  var st=links.map(function(){ return {c:0,a:0,d:0}; });
+  function frame(now){
+    if(!gl) return;
+    var dt=calm?9:Math.min(.05,(now-last)/1000); last=now;
+    if(!nav.classList.contains('show')||!nav.offsetWidth){ setTimeout(function(){ requestAnimationFrame(frame); },200); return; }
+    var k=Math.min(2,window.devicePixelRatio||1), W=nav.clientWidth, H=nav.clientHeight, w=Math.round(W*k), h=Math.round(H*k);
+    if(cv.width!==w||cv.height!==h){ cv.width=w; cv.height=h; }
+    gl.clearColor(0,0,0,0); gl.clear(gl.COLOR_BUFFER_BIT); gl.uniform1f(U.T,calm?3:(now-t0)/1000%600);
+    links.forEach(function(el,i){
+      var o=st[i], to=el.classList.contains('on')?1:el.matches(':hover,:focus-visible')?.5:0;
+      if(to){
+        if(!o.c) o.a=to;
+        o.c=Math.min(1,o.c+dt/.7); o.d=Math.max(0,o.d-dt/.3); o.a+=(to-o.a)*Math.min(1,dt*7);
+      }else if(o.c){ o.d+=dt/.65; if(o.d>=1) o.c=o.d=0; }
+      if(!o.c) return;
+      var y=el.offsetTop+el.offsetParent.offsetTop*(el.offsetParent===nav?0:1), top=Math.round(y*k), bh=Math.round((y+el.offsetHeight)*k)-top;
+      gl.viewport(0,h-top-bh,w,bh); gl.uniform1f(U.N,i); gl.uniform2f(U.Z,W,el.offsetHeight);
+      gl.uniform3f(U.S,1-Math.pow(1-o.c,2.2),o.a,o.d); gl.drawArrays(gl.TRIANGLES,0,3);
+    });
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
 })();
 </script>
 <script src="assets/js/script.js" defer></script>
