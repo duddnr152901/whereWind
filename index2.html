@@ -14,6 +14,7 @@
 <style>
 /* 순바탕 (한국출판문화산업진흥원, OFL) — assets/fonts 에 파일을 넣으면 적용, 없으면 Noto Serif KR로 표시 */
 @font-face{font-family:'SunBatang';font-weight:100 900;font-display:swap;src:url(assets/web/sunbatang-b.woff2) format('woff2')}
+@font-face{font-family:'SunBatang';font-weight:100 900;font-display:swap;src:url(assets/web/sunbatang-b-add.woff2) format('woff2');unicode-range:U+AC04,U+AC15,U+AC8C,U+ACBD,U+B294,U+B354,U+B808,U+B85C,U+B97C,U+BC29,U+BCF4,U+C0AC,U+C0DD,U+C138,U+C2DC,U+C5EC,U+C5F0,U+C694,U+C6B1,U+C6B4,U+C720,U+C758,U+C774,U+C77C,U+C784,U+C9C0,U+CC28,U+CC38,U+CCD0,U+CD1D,U+CFE0,U+D0DD,U+D15C,U+D3BC,U+D3F0,U+D50C,U+D558,U+D56D,U+D574,U+D5D8,U+D61C,U+D638}
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;background:#e9e8e5;color:#241a16;font-family:"Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;-webkit-font-smoothing:antialiased}
 html,body{scrollbar-width:none;-ms-overflow-style:none}
@@ -93,20 +94,23 @@ button{font-family:inherit}
 .kv-logo-mo{left:0;right:0;margin:0 auto;top:4vw;width:min(38vw,190px);animation:none}
 .kv-8{position:absolute;z-index:2;left:0;right:0;bottom:calc(var(--u) * -2.2);display:flex;flex-direction:column;align-items:center}
 .kv-8::before{content:"";position:absolute;z-index:-1;left:50%;top:64%;width:calc(var(--u) * 66);height:50%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(0,0,0,.8) 0%,rgba(0,0,0,.65) 40%,rgba(0,0,0,.3) 72%,rgba(0,0,0,0) 100%);pointer-events:none}
-.kv-8::after{content:"";position:absolute;z-index:-1;left:50%;top:22%;width:calc(var(--u) * 58);height:46%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(0,0,0,.6) 0%,rgba(0,0,0,.45) 45%,rgba(0,0,0,.18) 75%,rgba(0,0,0,0) 100%);pointer-events:none}
-.kv-9{width:calc(var(--u) * 30);height:auto;max-width:none;filter:drop-shadow(0 2px 4px rgba(0,0,0,.75)) drop-shadow(0 0 16px rgba(0,0,0,.55));animation:fadeUp .8s ease .2s both}
+.kv-8::after{content:"";position:absolute;z-index:-1;left:50%;top:22%;width:calc(var(--u) * 72);height:74%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(0,0,0,.82) 0%,rgba(0,0,0,.68) 45%,rgba(0,0,0,.3) 75%,rgba(0,0,0,0) 100%);pointer-events:none}
+.kv-9{margin:0;font-size:calc(var(--u) * 2.7);filter:drop-shadow(0 2px 4px rgba(0,0,0,.75)) drop-shadow(0 0 16px rgba(0,0,0,.55));animation:fadeUp .8s ease .2s both}
 .kv-10{position:relative;margin:calc(var(--u) * 1.6) 0 0;padding:calc(var(--u) * .7) calc(var(--u) * 3.2);font-family:'SunBatang','Noto Serif KR',serif;font-weight:700;font-size:calc(var(--u) * 1.45);line-height:1.4;letter-spacing:-.01em;color:#f3e6cf;text-shadow:0 1px 3px rgba(0,0,0,.6);white-space:nowrap;animation:fadeUp .8s ease .32s both}
 .kv-10::before,.kv-10::after,.kv-19::before,.kv-19::after{content:"";position:absolute;left:0;right:0;height:1px;background:linear-gradient(90deg,rgba(201,163,106,0) 0%,rgba(201,163,106,.85) 50%,rgba(201,163,106,0) 100%)}
 .kv-10::before,.kv-19::before{top:0}.kv-10::after,.kv-19::after{bottom:0}
 .kv-hl{font-style:normal;background:linear-gradient(180deg,#fff6d2 0%,#f6d27a 50%,#e0a948 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.55))}
-.kv-11{width:calc(var(--u) * 42);max-width:none;margin-top:calc(var(--u) * 1.36);animation:fadeUp .8s ease .44s both;filter:brightness(0) invert(.84) sepia(.4) saturate(1.05) hue-rotate(-4deg) drop-shadow(0 1px 2px rgba(0,0,0,.6))}
+.kv-11{clip-path:inset(0 19.4% 0 19.9%);width:calc(var(--u) * 42);max-width:none;margin-top:calc(var(--u) * 1.36);animation:fadeUp .8s ease .44s both;filter:brightness(0) invert(.84) sepia(.4) saturate(1.05) hue-rotate(-4deg) drop-shadow(0 1px 2px rgba(0,0,0,.6))}
 .kv-12{width:calc(var(--u) * 18.2);margin-top:calc(var(--u) * 1.69);aspect-ratio:699/137;padding:0 0 calc(var(--u) * .4) 0;border:0;background:url(assets/cta.webp) center/100% 100% no-repeat;font-family:'SunBatang','Noto Serif KR',serif;font-weight:700;font-size:clamp(16px,calc(var(--u) * 1.25),25px);letter-spacing:-.01em;color:#f3e6cf;text-shadow:0 1px 2px rgba(0,0,0,.6);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:.4vw;animation:fadeUp .8s ease .56s both;filter:drop-shadow(0 8px 14px rgba(40,25,18,.25))}
 .kv-13{display:flex;flex-direction:column}
 .kv-14{position:relative;flex:none;width:100%;height:78vw;overflow:hidden}
 .kv-15{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
 .kv-16{position:absolute;left:0;right:0;bottom:0;width:100%;height:60%;pointer-events:none;display:block}
 .kv-17{position:relative;z-index:2;margin-top:-24vw;padding:22vw 0 48px;background:linear-gradient(180deg,rgba(14,13,12,0) 6vw,rgba(14,13,12,.85) 15vw,#0e0d0c 24vw);display:flex;flex-direction:column;align-items:center;gap:14px;overflow:hidden}
-.kv-18{width:min(84vw,420px);max-width:none;height:auto;margin:-6vw 0 0}
+.kv-18{margin:-6vw 0 0;font-size:min(4.7vw,34px);filter:drop-shadow(0 1px 3px rgba(0,0,0,.7))}.kv-18 .kv-tl:first-child{font-size:1.3em}
+.kv-tt{font-family:'SunBatang','Noto Serif KR',serif;font-weight:700;line-height:1.3;letter-spacing:-.08em;word-spacing:-.1em;text-align:center;white-space:nowrap}
+.kv-tl{display:block;padding:0 .1em;background:linear-gradient(180deg,#fff 22%,#f6eedf 48%,#dfc8a2 88%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#f0e2c8}.kv-tl b{font-weight:inherit;font-size:1.2em}.kv-tl i{font-style:normal;letter-spacing:-.2em}.kv-up{display:inline-block;font-size:1.07em;background:linear-gradient(180deg,#fff 22%,#fdeab4 38%,#f6d27a 56%,#e0a948 88%);-webkit-background-clip:text;background-clip:text}.kv-dn{font-size:.84em}
+.kv-tl:first-child::before,.kv-tl:first-child::after{content:"";opacity:.7;display:inline-block;vertical-align:middle;width:calc(var(--o,1em) * 2.8);height:calc(var(--o,1em) * .64);margin:0 .32em 0 0;background:url(assets/date3.webp) calc(var(--o,1em) * -.185) 0/calc(var(--o,1em) * 16.2) auto no-repeat;filter:brightness(0) invert(.95) sepia(.25) drop-shadow(0 0 0 #f3e6cf) drop-shadow(0 0 0 #f3e6cf) drop-shadow(0 1px 2px rgba(0,0,0,.7))}.kv-tl:first-child::after{margin:0 0 0 .32em;background-position:calc(var(--o,1em) * -13.21) calc(var(--o,1em) * .05)}.kv-18 .kv-tl:first-child{--o:.72em}.kv-9 .kv-tl:first-child{--o:1.15em}
 .kv-19{position:relative;margin:0;padding:10px 16px;font-family:'SunBatang','Noto Serif KR',serif;font-weight:700;font-size:clamp(12px,3.75vw,18px);letter-spacing:-.03em;line-height:1.4;color:#f3e6cf;text-shadow:0 1px 3px rgba(0,0,0,.6);text-align:center;white-space:nowrap}
 .kv-20{padding:0 12px;font-family:'SunBatang','Noto Serif KR',serif;font-weight:700;font-size:clamp(13px,4.1vw,18px);color:#f3e6cf;text-shadow:0 1px 3px rgba(0,0,0,.6);text-align:center;white-space:nowrap}
 .kv-21{width:min(300px,78vw);aspect-ratio:699/137;margin-top:6px;padding:0 0 2px;border:0;background:url(assets/cta.webp) center/100% 100% no-repeat;font-family:'SunBatang','Noto Serif KR',serif;font-weight:700;font-size:20px;color:#f3e6cf;text-shadow:0 1px 2px rgba(0,0,0,.6);cursor:pointer}
@@ -208,6 +212,30 @@ button{font-family:inherit}
 .ht-9 .ms-25::before{inset:1.3px;background:linear-gradient(180deg,#2d2d2e 0%,#202021 14%,#111112 100%)}
 /* 수묵 느낌 지글지글 테두리 */
 .ms-23 .ms-25,.rw-2 .ms-25,.cp-9::before{filter:url(#inkEdge)}
+/* 리워드: 요약 띠 + 타임라인 + 일차별 카드 */
+#mission .ms-12>.ms-15{margin-bottom:clamp(18px,1.8vw,26px)}
+.rs-sum{width:fit-content;margin:0 auto clamp(26px,2.6vw,38px);padding:14px 56px 18px 48px;font-family:'SunBatang','Noto Serif KR',serif;font-weight:700;font-size:clamp(17px,1.5vw,23px);line-height:1.3;color:#f3e6cf;background:url(assets/reward_deco.webp) center/100% 100% no-repeat;text-shadow:0 1px 2px rgba(0,0,0,.5);white-space:nowrap}
+.rs-cm{font-style:normal;letter-spacing:-.2em}
+.rs-list{position:relative;list-style:none;margin:0 0 clamp(56px,6vw,90px);padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.4vw,16px)}
+.rs-list::before{content:"";position:absolute;left:0;right:0;top:8px;height:1px;background:linear-gradient(90deg,rgba(176,132,66,.25),#b08442 12%,#b08442 88%,rgba(176,132,66,.25))}
+.rs-wrap{position:relative}.rs-ink{position:absolute;left:-14px;top:-31.5px;width:calc(100% + 28px);height:80px;pointer-events:none;display:none}
+.rs-wrap.ink .rs-ink{display:block}.rs-wrap.ink .rs-list::before,.rs-wrap.ink .rs-item::before{visibility:hidden}
+.rs-item{position:relative;display:flex;flex-direction:column;min-width:0;padding-top:30px}
+.rs-item::before{content:"";position:absolute;left:50%;top:0;width:17px;height:17px;margin-left:-8.5px;box-sizing:border-box;border:1px solid #b08442;border-radius:50%;background:radial-gradient(circle,#b08442 0 3.5px,#fbf8f1 4.2px)}
+.rs-day{display:flex;flex-direction:column;gap:2px;margin-bottom:14px;text-align:center;font-family:'SunBatang','Noto Serif KR',serif;color:#241a16;line-height:1.4}
+.rs-day strong{font-size:clamp(18px,1.5vw,22px);font-weight:700}.rs-day span{font-size:clamp(14px,1.1vw,16px);color:#5e534c}
+.rs-card{flex:1;flex-flow:column nowrap;justify-content:center;gap:8px;padding:22px 14px 24px}
+.rs-card .mission-done:not([hidden]){position:absolute;inset:0;z-index:5}
+.rs-chips{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:92px}
+.rs-chip{display:flex;align-items:center;justify-content:center;flex:none;width:calc(50% - 5px);max-width:134px;height:72px;box-sizing:border-box;background:#fff;border-radius:10px;box-shadow:0 2px 9px rgba(60,40,30,.2)}
+.rs-chip img{display:block;height:auto}.rs-pica{width:74%;transform:translateY(2px)}.rs-yu{width:78%}
+.rs-val{font-family:'SunBatang','Noto Serif KR',serif;font-weight:900;font-size:clamp(20px,1.7vw,25px);line-height:1.25;letter-spacing:-.02em;color:#3f2408;white-space:nowrap}
+@media (max-width:768px){.rs-sum{padding:12px 40px 16px 34px}
+.rs-list{grid-template-columns:1fr;gap:22px;padding-left:30px}
+.rs-list::before{left:8px;right:auto;top:10px;bottom:0;width:1px;height:auto;background:linear-gradient(180deg,#b08442 85%,rgba(176,132,66,0))}
+.rs-ink{left:-16px;top:-14px;width:49px;height:calc(100% - 14px)}
+.rs-item{padding-top:0}.rs-item::before{left:-30px;top:4px;margin-left:0}
+.rs-day{flex-direction:row;align-items:baseline;gap:8px;margin-bottom:10px;text-align:left}}
 .cp-5 .ms-41{display:none}
 .ml-2::before{content:"";position:absolute;inset:0;z-index:1;border:1.8px solid #686868;pointer-events:none;filter:url(#inkLine)}
 .vd-2::after{content:"";position:absolute;inset:6px;border:1.3px solid #686868;z-index:1;pointer-events:none;filter:url(#inkEdge)}
@@ -228,14 +256,14 @@ button{font-family:inherit}
 .cp-7::before,.cp-7::after{content:"";opacity:.3;flex:none;width:13px;height:13px;background:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 12.4 12.4%27%3E%3Cg fill=%27%23f3e6cf%27%3E%3Ccircle cx=%276.2%27 cy=%272.7%27 r=%272.6%27/%3E%3Ccircle cx=%276.2%27 cy=%279.7%27 r=%272.6%27/%3E%3Ccircle cx=%272.7%27 cy=%276.2%27 r=%272.6%27/%3E%3Ccircle cx=%279.7%27 cy=%276.2%27 r=%272.6%27/%3E%3Ccircle cx=%276.2%27 cy=%276.2%27 r=%272%27/%3E%3C/g%3E%3Ccircle cx=%276.2%27 cy=%276.2%27 r=%271%27 fill=%27%235a4a34%27/%3E%3C/svg%3E") center/contain no-repeat}
 .cp-8{font-family:'SunBatang','Noto Serif KR',serif;font-size:clamp(15px,1.3vw,18px);font-weight:700;color:#e8c48a}
 @media (max-width:768px){.cp-5{align-items:center;text-align:center}.cp-5 .ms-31{align-self:center}.cp-7{font-size:24px}.cp-6{flex-direction:column;align-items:center;justify-content:center;gap:2px}}
-.cp-9{position:relative;list-style:none;margin:0;padding:clamp(22px,2.4vw,32px) clamp(20px,2.4vw,30px) clamp(24px,2.6vw,34px);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2vw,26px) 12px}
+.cp-9{position:relative;list-style:none;margin:0;padding:clamp(22px,2.4vw,32px) clamp(20px,2.4vw,30px) clamp(24px,2.6vw,34px);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(22px,2.2vw,32px) 8px}
 .cp-9{isolation:isolate;background:linear-gradient(180deg,#4a4a4b 0%,#3a3a3b 55%,#2e2e2f 100%)}
 .cp-9::before{content:"";position:absolute;inset:0 6px 6px;z-index:-1;border:1.5px solid #c9a862;background:linear-gradient(180deg,#fbfaf5 0%,#f1efe6 100%);pointer-events:none}
 .cp-4{border:0;background:none;box-shadow:0 8px 24px rgba(30,40,30,.12)}
 .cp-9 li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
-.cp-10{display:block;width:clamp(72px,6.2vw,92px);height:auto;aspect-ratio:173/180;object-fit:contain;margin-bottom:4px;filter:drop-shadow(0 3px 6px rgba(0,0,0,.12))}
-.cp-11{font-size:clamp(14px,1.05vw,15px);font-weight:700;color:#241a16}
-.cp-12{font-family:'SunBatang','Noto Serif KR',serif;font-size:clamp(15px,1.15vw,17px);font-weight:900;color:#3f2408;line-height:1.1}.ms-46{position:relative;z-index:1;isolation:isolate;background:#0e0e0e;margin-top:calc(clamp(72px,11vw,200px) * -.55);-webkit-mask:url(assets/mid_mask.webp) center top/120% clamp(72px,11vw,200px) no-repeat,linear-gradient(#000,#000) center/100% calc(100% - clamp(72px,11vw,200px) * 2 + 2px) no-repeat,url(assets/mid_mask_b.webp) center bottom/120% clamp(72px,11vw,200px) no-repeat;mask:url(assets/mid_mask.webp) center top/120% clamp(72px,11vw,200px) no-repeat,linear-gradient(#000,#000) center/100% calc(100% - clamp(72px,11vw,200px) * 2 + 2px) no-repeat,url(assets/mid_mask_b.webp) center bottom/120% clamp(72px,11vw,200px) no-repeat}
+.cp-10{display:block;width:clamp(76px,6.6vw,106px);max-width:100%;height:auto;aspect-ratio:173/180;object-fit:contain;margin-bottom:4px;filter:drop-shadow(0 3px 6px rgba(0,0,0,.12))}
+.cp-11{font-size:clamp(16px,1.2vw,19px);font-weight:700;line-height:1.3;letter-spacing:-.02em;color:#1a120e;white-space:nowrap}
+.cp-12{font-family:'SunBatang','Noto Serif KR',serif;font-size:clamp(18px,1.35vw,22px);font-weight:900;color:#8a2f0f;line-height:1.1}.ms-46{position:relative;z-index:1;isolation:isolate;background:#0e0e0e;margin-top:calc(clamp(72px,11vw,200px) * -.55);-webkit-mask:url(assets/mid_mask.webp) center top/120% clamp(72px,11vw,200px) no-repeat,linear-gradient(#000,#000) center/100% calc(100% - clamp(72px,11vw,200px) * 2 + 2px) no-repeat,url(assets/mid_mask_b.webp) center bottom/120% clamp(72px,11vw,200px) no-repeat;mask:url(assets/mid_mask.webp) center top/120% clamp(72px,11vw,200px) no-repeat,linear-gradient(#000,#000) center/100% calc(100% - clamp(72px,11vw,200px) * 2 + 2px) no-repeat,url(assets/mid_mask_b.webp) center bottom/120% clamp(72px,11vw,200px) no-repeat}
 .ms-47{position:absolute;inset:0;background:url(assets/chalk_bg.webp) center top/cover no-repeat;mix-blend-mode:screen;opacity:.4;pointer-events:none}
 .ms-48{position:absolute;left:50%;bottom:0;width:120%;transform:translateX(-50%);aspect-ratio:16/9;max-height:100%;background:url(assets/bottom_bg.webp) center bottom/cover no-repeat;mix-blend-mode:screen;opacity:.22;-webkit-mask-image:linear-gradient(90deg,#000 0%,#000 18%,rgba(0,0,0,.15) 42%,rgba(0,0,0,.15) 58%,#000 82%,#000 100%);mask-image:linear-gradient(90deg,#000 0%,#000 18%,rgba(0,0,0,.15) 42%,rgba(0,0,0,.15) 58%,#000 82%,#000 100%);pointer-events:none}
 .ms-49{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,0) 10%,rgba(0,0,0,0) 90%,rgba(0,0,0,.15) 100%);pointer-events:none}
@@ -322,6 +350,8 @@ button{font-family:inherit}
 .vd-layer iframe{--w:max(100cqw,177.78cqh);position:absolute;left:50%;top:50%;width:var(--w);max-width:none;height:calc(var(--w) * .5625 + 280px);transform:translate(-50%,-50%);border:0;display:block}
 @media (max-width:768px){.vd-sec{--m:16vw;--vh:70vw;background-image:linear-gradient(#0e0d0c,#0e0d0c)}}
 /* 영상 준비 중 화면 (HOW TO PLAY 배경과 같은 수묵 톤). 영상이 나오면 서서히 사라짐 */
+.vd-cap{position:absolute;z-index:3;left:0;right:0;top:0;margin:0;padding:calc(var(--m) * .62) 16px calc(var(--m) * .9);background:linear-gradient(180deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.6) 50%,rgba(0,0,0,0) 100%);font-family:'SunBatang','Noto Serif KR',serif;font-weight:700;font-size:clamp(15px,1.5vw,32px);line-height:1.4;letter-spacing:-.03em;text-align:center;color:#f3e6cf;text-shadow:0 2px 8px rgba(0,0,0,.7);opacity:0;pointer-events:none}
+.vd-2.ready .vd-cap{opacity:1}
 .vd-load{position:absolute;inset:0;z-index:2;isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#0e0e0e}
 .vd-2.ready .vd-load,.vd-2.fail .vd-load{opacity:0;visibility:hidden;transition:opacity .9s ease,visibility 0s .9s}
 .vd-2.ready .vd-load *,.vd-2.fail .vd-load *{animation-play-state:paused}
@@ -349,8 +379,8 @@ button{font-family:inherit}
 .cu-date strong{color:#e8c48a;font-weight:700}
 .cu-img{width:100%;max-width:320px;margin:8px 0 10px;border:1px solid rgba(255,255,255,.16);overflow:hidden}
 .cu-img img{width:100%;height:auto}
-.cu-note{margin-top:clamp(20px,2vw,28px);text-align:center;font-size:15px;line-height:1.7;color:#b9b0a6}
-.cu-note strong{margin-right:10px;color:#e8c48a;font-weight:700}
+.cu-note{margin-top:clamp(28px,2.8vw,40px);text-align:center}.cu-note .nt-4{justify-content:center;margin-bottom:16px}.cu-note .nt-7{display:block;text-wrap:balance;word-break:keep-all}.cu-note .nt-8{margin-right:8px}
+.cu-nb{white-space:nowrap}
 /* 오른쪽 고정 메뉴: 검정 박스 + 현재 위치/마우스 올린 칸을 회색 먹으로 꽉 채움(WebGL, .sn-ink). KV에서는 숨김(.show는 JS가 붙임) */
 .sn{position:fixed;z-index:900;right:0;top:calc(50% + var(--hh,80px) / 2);width:196px;padding:0;background:#141414;border:1px solid #4a4a4a;border-right:0;opacity:0;visibility:hidden;transform:translate(100%,-50%);transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .4s,visibility 0s .5s}
 .sn.show{opacity:1;visibility:visible;transform:translate(0,-50%);transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .4s}
@@ -408,7 +438,7 @@ button{font-family:inherit}
       <div class="kv-6"></div>
       <img class="kv-logo" src="assets/web/logo_b.webp" alt="연운 로고" width="1280" height="479">
       <div class="kv-8">
-      <img class="kv-9" src="assets/web/title2.webp?v=2" alt="PC방에서 강호를 누비고, 15,000 마일리지와 아이템 보상을 획득하라!" width="1600" height="574">
+      <p class="kv-9 kv-tt"><span class="kv-tl"><b>P</b>C방에서 <b>강</b>호를 <b>누</b>비고,</span> <span class="kv-tl"><span class="kv-up"><b>15<i>,</i>000</b> <b>마</b>일리지와 <b>아</b>이템 <b>보</b>상</span><span class="kv-dn">을 <b>획</b>득하라!</span></span></p>
       <p class="kv-10">전 세계 1억 명이 선택한 <em class="kv-hl">‘연운’</em> · TGA 2026 수상작</p>
       <img class="kv-11" src="assets/date3.webp" alt="12/28(월) ~ 1/24(일) | 피카플레이 회원 대상">
       <button class="hv1 kv-12" type="button" onclick="window.open('https://store.steampowered.com/app/3564740/%EC%97%B0%EC%9A%B4/?l=koreana','_blank','noopener')"><span class="cta-label">지금 바로 플레이</span></button>
@@ -423,7 +453,7 @@ button{font-family:inherit}
       <img class="kv-logo kv-logo-mo" src="assets/web/logo_b.webp" alt="연운 로고" width="1280" height="479">
     </div>
     <div class="kv-17">
-      <img class="kv-18" src="assets/web/title2.webp?v=2" alt="PC방에서 강호를 누비고, 15,000 마일리지와 아이템 보상을 획득하라!" width="1600" height="574">
+      <p class="kv-18 kv-tt"><span class="kv-tl"><b>P</b>C방에서 <b>강</b>호를 <b>누</b>비고,</span> <span class="kv-tl"><span class="kv-up"><b>15<i>,</i>000</b> <b>마</b>일리지와 <b>아</b>이템 <b>보</b>상</span><span class="kv-dn">을 <b>획</b>득하라!</span></span></p>
       <p class="kv-19">전 세계 1억 명이 선택한 <em class="kv-hl">‘연운’</em> · TGA 2026 수상작</p>
       <p class="kv-20">12/28(월) ~ 1/24(일) | 피카플레이 회원 대상</p>
       <button class="kv-21" type="button" onclick="window.open('https://store.steampowered.com/app/3564740/%EC%97%B0%EC%9A%B4/?l=koreana','_blank','noopener')"><span class="cta-label">지금 바로 플레이</span></button>
@@ -438,6 +468,8 @@ button{font-family:inherit}
     <img class="vd-poster" src="assets/web/kv_pc.webp" alt="" hidden>
     <div class="vd-layer" aria-hidden="true"><div id="vdPlayerA"></div></div>
     <div class="vd-layer" aria-hidden="true"><div id="vdPlayerB"></div></div>
+    <!-- 영상 재생이 시작되면(.ready) 상단 딤과 함께 나타나는 문구 -->
+    <p class="vd-cap">DLSS 5로 더욱 생생하게 펼쳐지는<span class="mo-only"><br></span> 강호를 경험해 보세요.</p>
     <!-- 영상 준비 중 화면: 수묵화 배경 + 먹 원 로딩 -->
     <div class="vd-load" role="status">
       <div class="vd-load-bg" aria-hidden="true"></div>
@@ -584,116 +616,145 @@ button{font-family:inherit}
   <div class="ms-12">
     <div class="sec-head ms-15">
       <span class="ms-16"><span class="ms-17"></span><span class="ms-18">REWARD</span><span class="ms-19"></span></span>
-      <h2 class="ms-20">PC방에서 플레이하고,<br>역대급 혜택을 동시에!</h2>
-      <p class="ms-21">피카 PC방에서 연운을 1시간 플레이할 때마다<br>회차별 보상이 지급됩니다.</p>
+      <h2 class="ms-20">PC방 플레이 혜택</h2>
+      <p class="ms-21">PC방에서 연운을 1시간씩 플레이하고,<span class="mo-only"><br></span> 참여 일차별 보상을 받아보세요!</p>
     </div>
 
-    <div class="rw-1">
-      <figure class="rw-2">
-        <div class="ms-24" aria-hidden="true"></div>
-        <div class="ms-25" aria-hidden="true"></div>
-        <span class="ms-26" aria-hidden="true"></span><span class="ms-27" aria-hidden="true"></span><span class="ms-28" aria-hidden="true"></span><span class="ms-29" aria-hidden="true"></span>
-        <span class="ms-31">PICA PC방 마일리지</span>
-        <img class="rw-3" src="assets/web/mileage5000.webp" alt="PICA PC방 마일리지 5,000 티켓 · 피카플레이 가맹 PC방에서 사용 가능" width="500" height="300" loading="lazy">
-        <figcaption>
-          <p class="rw-4">총 15,000M</p>
-          <p class="rw-5">1회차 5,000M · 2회차 10,000M 지급</p>
-        </figcaption>
-      </figure>
-      <figure class="rw-2">
-        <div class="ms-24" aria-hidden="true"></div>
-        <div class="ms-25" aria-hidden="true"></div>
-        <span class="ms-26" aria-hidden="true"></span><span class="ms-27" aria-hidden="true"></span><span class="ms-28" aria-hidden="true"></span><span class="ms-29" aria-hidden="true"></span>
-        <span class="ms-31">연운 전용 게임 쿠폰</span>
-        <img class="rw-3 rw-3c" src="assets/web/ticket2.webp" alt="금박 장식이 있는 연운 GAME COUPON" width="728" height="303" loading="lazy">
-        <figcaption>
-          <p class="rw-4">게임 쿠폰</p>
-          <p class="rw-5">1·3회차 지급</p>
-        </figcaption>
-      </figure>
-    </div>
-
-    <div class="ms-22">
-
-        <article class="mission-card ms-23" data-mission="1">
-          <div class="ms-24" aria-hidden="true"></div>
-          <div class="ms-25"></div>
-          <span class="ms-26" aria-hidden="true"></span>
-          <span class="ms-27" aria-hidden="true"></span>
-          <span class="ms-28" aria-hidden="true"></span>
-          <span class="ms-29" aria-hidden="true"></span>
-          <div class="ms-30">
-            <span class="ms-31">1회차</span>
-            <h3 class="ms-32">피카 PC방 1시간 플레이</h3>
-          </div>
-          <div class="ms-33">
-            <img class="ms-34" src="assets/reward_deco3.webp" alt="" aria-hidden="true">
-            <p class="ms-35">5,000M</p>
-            
-              <p class="ms-36">+ 게임 쿠폰</p>
-            
-          </div>
+    <p class="rs-sum">총 15<i class="rs-cm">,</i>000M + 연운 게임 쿠폰</p>
+    <div class="rs-wrap"><canvas class="rs-ink" aria-hidden="true"></canvas>
+    <ol class="rs-list">
+      <li class="rs-item">
+        <div class="rs-day"><strong>참여 1일차</strong><span>연운 1시간 플레이</span></div>
+        <article class="mission-card ms-23 rs-card" data-mission="1">
+          <div class="ms-25" aria-hidden="true"></div>
+          <div class="rs-chips"><span class="rs-chip"><img class="rs-pica" src="assets/web/logo_picaplay.webp" alt="피카플레이 마일리지" width="560" height="190" loading="lazy"></span><span class="rs-chip"><img class="rs-yu" src="assets/web/logo_b.webp" alt="연운 게임 쿠폰" width="1280" height="479" loading="lazy"></span></div>
+          <p class="rs-val">5<i class="rs-cm">,</i>000M + 게임 쿠폰</p>
           <div class="mission-done" data-mission="1" hidden>
-            <div class="ms-37">
-              <span class="ms-38">완료한 미션</span>
-            </div>
+            <div class="ms-37"><span class="ms-38">완료한 미션</span></div>
           </div>
         </article>
-      
-        <article class="mission-card ms-23" data-mission="2">
-          <div class="ms-24" aria-hidden="true"></div>
-          <div class="ms-25"></div>
-          <span class="ms-26" aria-hidden="true"></span>
-          <span class="ms-27" aria-hidden="true"></span>
-          <span class="ms-28" aria-hidden="true"></span>
-          <span class="ms-29" aria-hidden="true"></span>
-          <div class="ms-30">
-            <span class="ms-31">2회차</span>
-            <h3 class="ms-32">피카 PC방 1시간 플레이</h3>
-          </div>
-          <div class="ms-33">
-            <img class="ms-34" src="assets/reward_deco3.webp" alt="" aria-hidden="true">
-            <p class="ms-35">10,000M</p>
-          </div>
+      </li>
+      <li class="rs-item">
+        <div class="rs-day"><strong>참여 2일차</strong><span>연운 1시간 플레이</span></div>
+        <article class="mission-card ms-23 rs-card" data-mission="2">
+          <div class="ms-25" aria-hidden="true"></div>
+          <div class="rs-chips"><span class="rs-chip"><img class="rs-pica" src="assets/web/logo_picaplay.webp" alt="피카플레이 마일리지" width="560" height="190" loading="lazy"></span></div>
+          <p class="rs-val">10<i class="rs-cm">,</i>000M</p>
           <div class="mission-done" data-mission="2" hidden>
-            <div class="ms-37">
-              <span class="ms-38">완료한 미션</span>
-            </div>
+            <div class="ms-37"><span class="ms-38">완료한 미션</span></div>
           </div>
         </article>
-      
-        <article class="mission-card ms-23" data-mission="3">
-          <div class="ms-24" aria-hidden="true"></div>
-          <div class="ms-25"></div>
-          <span class="ms-26" aria-hidden="true"></span>
-          <span class="ms-27" aria-hidden="true"></span>
-          <span class="ms-28" aria-hidden="true"></span>
-          <span class="ms-29" aria-hidden="true"></span>
-          <div class="ms-30">
-            <span class="ms-31">3회차</span>
-            <h3 class="ms-32">피카 PC방 1시간 플레이</h3>
-          </div>
-          <div class="ms-33">
-            <img class="ms-34" src="assets/reward_deco3.webp" alt="" aria-hidden="true">
-            <p class="ms-35">게임 쿠폰</p>
-            
-          </div>
+      </li>
+      <li class="rs-item">
+        <div class="rs-day"><strong>참여 3일차</strong><span>연운 1시간 플레이</span></div>
+        <article class="mission-card ms-23 rs-card" data-mission="3">
+          <div class="ms-25" aria-hidden="true"></div>
+          <div class="rs-chips"><span class="rs-chip"><img class="rs-yu" src="assets/web/logo_b.webp" alt="연운 게임 쿠폰" width="1280" height="479" loading="lazy"></span></div>
+          <p class="rs-val">게임 쿠폰</p>
           <div class="mission-done" data-mission="3" hidden>
-            <div class="ms-37">
-              <span class="ms-38">완료한 미션</span>
-            </div>
+            <div class="ms-37"><span class="ms-38">완료한 미션</span></div>
           </div>
         </article>
-      
+      </li>
+    </ol>
     </div>
+<script>
+/* 리워드 타임라인: 화면에 들어오면 붓이 먹선을 긋고, 선이 지나가는 방향으로 점마다 먹 원과 금색이 채워지며 번짐. 이후엔 먹이 은은하게 흐름 (WebGL)
+   WebGL이 안 되면 기존 금색 선·점(CSS)이 그대로 보임 */
+(function(){
+  var wrap=document.querySelector('.rs-wrap'), cv=wrap.querySelector('.rs-ink'), items=wrap.querySelectorAll('.rs-item');
+  if(!window.IntersectionObserver) return;
+  var gl=cv.getContext('webgl',{alpha:true,premultipliedAlpha:true,antialias:false}); if(!gl) return;
+  var DRAW=1, CROSS=.2; // DRAW: 선을 긋는 시간(초), CROSS: 붓이 원 하나를 지나며 함께 그리는 시간(초)
+  var VS='attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
+  var FS=[
+  'precision highp float;uniform vec2 R;uniform float K,T,V,L,H;uniform vec3 D,A;', // R:크기(px) K:배율 V:세로 여부 L:선 길이 H:붓 위치 D:점 위치 A:점에 닿는 시각
+  'float h(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x);}',
+  'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}',
+  'float fbm(vec2 p){float s=0.,a=.5;for(int i=0;i<4;i++){s+=a*n(p);p=p*2.03+17.1;a*=.5;}return s/.9375;}',
+  'void dot1(vec2 q,float d,float t,inout float ink,inout float wash,inout float gold,inout float hole){',
+  ' vec2 p=vec2(q.x-d,q.y);float r=length(p);hole*=smoothstep(8.,10.5,r);if(t<=0.||r>40.)return;',
+  ' float g=1.-exp(-t*2.4);',
+  ' float e=fbm(p*.13+d)*.65+fbm(p*.34+d*2.+T*.05)*.35;',                         // 번지는 가장자리
+  ' float B=(7.+15.*g+1.2*sin(T*.9+d))*(.8+.4*e);',
+  ' float b=1.-smoothstep(B*.55,B,r);float rim=smoothstep(B*.6,B*.88,r)*(1.-smoothstep(B*.88,B*1.06,r));',
+  ' wash=max(wash,(b*.17+rim*.13)*(.55+.75*fbm(p*.2+T*.07))*g);',
+  ' float th=fract((atan(p.y,p.x)+2.2)/6.2831853);',                              // 원 둘레 위치(굵기 변화용)
+  ' float fr=H-d+(n(vec2(p.y*.55,d))-.5)*4.;',                                    // 붓이 지나간 만큼만 원이 나타남
+  ' float W=2.1-.5*th+.5*(n(vec2(th*9.,4.))-.5);',
+  ' float rr=abs(r-10.2);',
+  ' float br=n(vec2(th*16.+4.,r*2.6));',
+  ' float ring=(1.-smoothstep(W*.55,W*.55+1.1,rr))*mix(1.,smoothstep(.2,.55,br),smoothstep(.45,1.,th));',
+  ' ink=max(ink,ring*(1.-smoothstep(fr-2.,fr,p.x)));',
+  ' gold=max(gold,(1.-smoothstep(5.9,6.9,r))*(1.-smoothstep(fr-2.,fr,p.x)));}',   // 원 안의 금색(5.9~6.9 = 반지름 px)
+  'void main(){',
+  ' vec2 f=gl_FragCoord.xy/K;f.y=R.y-f.y;vec2 q=V>.5?vec2(f.y,f.x-R.x*.5):vec2(f.x,f.y-R.y*.5);',
+  ' float s=q.x,dn=min(min(abs(s-D.x),abs(s-D.y)),abs(s-D.z));',
+  ' float c=q.y-(fbm(vec2(s*.014,3.))-.5)*4.*smoothstep(12.,80.,dn);',              // 원 근처에서는 흔들림 없이 정중앙을 지남
+  ' float u=clamp((s-14.)/L,0.,1.),end=smoothstep(0.,.05,u)*(1.-smoothstep(.93,1.,u));if(V>.5)end=1.-smoothstep(.86,1.,u);',
+  ' float inL=step(14.,s)*step(s,14.+L);',
+  ' float hd=H+(n(vec2(c*1.7,1.))-.5)*16.,on=1.-smoothstep(hd-5.,hd,s);',
+  ' float near=exp(-pow((s-H)/34.,2.))*step(H,9999.);',         // 붓끝은 조금 더 두껍고 진하게
+  ' float pp=fract(T/6.5)*(L+240.)-120.,pul=exp(-pow((s-14.-pp)/60.,2.))*smoothstep(2.2,3.4,T);', // 다 그린 뒤 선을 따라 흐르는 먹
+  ' float W=(.75+1.25*n(vec2(s*.021,8.))+.9*near+.75*pul)*(.35+.65*end);',
+  ' float br=.6*n(vec2(s*.035,c*2.1+5.))+.4*n(vec2(s*.11,c*3.7));',
+  ' float dry=.35+.5*n(vec2(s*.012,21.));',
+  ' float ink=(1.-smoothstep(W,W+.95,abs(c)))*mix(1.,smoothstep(.22,.6,br),dry*(1.-.7*max(near,pul)))*on*inL*mix(.4,1.,end);',
+  ' float age=clamp((H-s)/170.,0.,1.);',
+  ' float ws=3.5+7.*age*n(vec2(s*.03,T*.12))+4.*pul;',
+  ' float wash=exp(-pow(c/ws,2.))*(.07+.2*pow(fbm(vec2(s*.03-T*.12,c*.12)),2.)+.13*pul+.12*near)*on*inL*end;',
+  ' float gold=0.,hole=1.;',
+  ' float di=0.;',
+  ' dot1(q,D.x,T-A.x,di,wash,gold,hole);dot1(q,D.y,T-A.y,di,wash,gold,hole);dot1(q,D.z,T-A.z,di,wash,gold,hole);',
+  ' ink=max(ink*hole,di)*.9;',
+  ' vec2 ed=smoothstep(vec2(0.),vec2(9.),min(f,R-f));wash*=V>.5?ed.x:ed.y;',         // 캔버스 경계가 보이지 않게
+  ' float al=1.-(1.-ink)*(1.-clamp(wash,0.,1.));vec3 col=mix(vec3(.22,.2,.19),vec3(.09,.075,.07),ink);',
+  ' vec4 g=vec4(vec3(.69,.5,.24)*gold,gold);',
+  ' vec4 o=vec4(col*al,al);gl_FragColor=o*ink+(g+o*(1.-gold))*(1.-ink);}'].join('\n');
+  function sh(t,src){ var o=gl.createShader(t); gl.shaderSource(o,src); gl.compileShader(o); return o; }
+  var pr=gl.createProgram(); gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS)); gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS)); gl.linkProgram(pr);
+  if(!gl.getProgramParameter(pr,gl.LINK_STATUS)) return;
+  gl.useProgram(pr); gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());
+  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+  var a=gl.getAttribLocation(pr,'a'), U={}; gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+  ['R','K','T','V','L','H','D','A'].forEach(function(k){ U[k]=gl.getUniformLocation(pr,k); });
+  wrap.classList.add('ink');
 
-    <div class="ms-39">
-      <div class="ms-40" aria-hidden="true"></div>
-      <div class="ms-41" aria-hidden="true"></div>
-      <span class="sb-c sb-tl" aria-hidden="true"></span><span class="sb-c sb-tr" aria-hidden="true"></span><span class="sb-c sb-bl" aria-hidden="true"></span><span class="sb-c sb-br" aria-hidden="true"></span>
-      <p class="ms-42">5,000M + 10,000M <span class="sum-result ms-43">= 총 <span class="ms-44">15,000M</span> 마일리지</span></p>
-      <p class="ms-45">계정당 1일 1회, 총 3회까지 참여 가능합니다.</p>
-    </div>
+  var PAD=14, W=0, Ht=0, len=1, D=[0,0,0], A=[0,0,0], vert=false;
+  var calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function size(){ // 크기·점 위치를 실제 배치에서 읽음
+    var b=cv.getBoundingClientRect(), k=Math.min(2,window.devicePixelRatio||1); if(!b.width) return;
+    W=b.width; Ht=b.height; vert=window.matchMedia('(max-width:768px)').matches; len=(vert?Ht:W)-PAD*2;
+    cv.width=Math.round(W*k); cv.height=Math.round(Ht*k); gl.viewport(0,0,cv.width,cv.height);
+    for(var i=0;i<3;i++){ var r=items[i].getBoundingClientRect(); D[i]=vert?r.top-b.top+12.5:r.left-b.left+r.width/2; D[i]=Math.round(D[i]*2)/2; }
+    plan();
+    gl.uniform2f(U.R,W,Ht); gl.uniform1f(U.K,k); gl.uniform1f(U.V,vert?1:0); gl.uniform1f(U.L,len); gl.uniform3fv(U.D,D); gl.uniform3fv(U.A,A);
+  }
+  /* 붓의 이동 계획: 선 구간은 빠르게, 원 구간은 CROSS초 동안 지나감 */
+  var way=[];
+  function plan(){
+    var E=13, s0=Math.min(PAD,D[0]-E), s1=PAD+len+30, run=s1-s0-E*6, p=s0, t=0; way=[];
+    function add(to,d,slow){ if(to>p){ way.push([p,to,t,d,slow]); t+=d; p=to; } }
+    for(var i=0;i<3;i++){ add(D[i]-E,DRAW*(D[i]-E-p)/run,0); A[i]=t; add(D[i]+E,CROSS,1); }
+    add(s1,DRAW*(s1-p)/run,0);
+  }
+  function head(t){
+    for(var i=0;i<way.length;i++){ var w=way[i]; if(t<w[2]+w[3]){ var x=(t-w[2])/w[3]; if(!w[4]) x=.45*x+.55*x*x*(3-2*x); return w[0]+(w[1]-w[0])*x; } }
+    return 1e5;
+  }
+  function draw(t){
+    gl.uniform1f(U.T,t); gl.uniform1f(U.H,head(t)); gl.drawArrays(gl.TRIANGLES,0,3);
+  }
+  var t0=0, seen=false, live=false, raf=0, dead=false;
+  function frame(now){ raf=0; if(!live||dead) return; if(!t0) t0=now; draw((now-t0)/1000); raf=requestAnimationFrame(frame); }
+  function go(){ if(calm){ if(seen) draw(4); } else if(live&&seen&&!raf) raf=requestAnimationFrame(frame); }
+  size();
+  new IntersectionObserver(function(e){ live=e[e.length-1].isIntersecting; if(live){ seen=true; go(); } },{rootMargin:'0px 0px -22% 0px'}).observe(cv);
+  function re(){ if(!dead){ size(); if(calm&&seen) draw(4); } }
+  if(window.ResizeObserver) new ResizeObserver(re).observe(cv); else window.addEventListener('resize',re);
+  cv.addEventListener('webglcontextlost',function(){ dead=true; wrap.classList.remove('ink'); });
+})();
+</script>
 
     <div class="cp-1" id="coupon">
       <div class="ms-gem ms-gem-l" style="--src:url('assets/web/jade.webp');aspect-ratio:1381/1139" aria-hidden="true"></div>
@@ -709,8 +770,7 @@ button{font-family:inherit}
           <div class="cp-5">
             <div class="ms-40" aria-hidden="true"></div>
             <div class="ms-41" aria-hidden="true"></div>
-            <span class="ms-31">1회차 지급</span>
-            <div class="cp-6"><h4 class="cp-7">1회차 쿠폰</h4></div>
+            <div class="cp-6"><h4 class="cp-7">참여 1일차 쿠폰</h4></div>
           </div>
           <ul class="cp-9">
             <li><img class="cp-10" src="assets/web/i_jmo.webp" alt="" width="173" height="180" loading="lazy"><span class="cp-11">장명옥</span><span class="cp-12">400</span></li>
@@ -718,15 +778,14 @@ button{font-family:inherit}
             <li><img class="cp-10" src="assets/web/i_jin.webp" alt="" width="173" height="180" loading="lazy"><span class="cp-11">진옥</span><span class="cp-12">20</span></li>
             <li><img class="cp-10" src="assets/web/i_chim.webp" alt="" width="173" height="180" loading="lazy"><span class="cp-11">침중산</span><span class="cp-12">1</span></li>
             <li><img class="cp-10" src="assets/web/i_yeom.webp" alt="" width="173" height="180" loading="lazy"><span class="cp-11">염색분말</span><span class="cp-12">4</span></li>
-            <li><img class="cp-10" src="assets/web/i_tong.webp" alt="" width="173" height="180" loading="lazy"><span class="cp-11">연운통보</span><span class="cp-12">10,000</span></li>
+            <li><img class="cp-10" src="assets/web/i_tong.webp" alt="" width="173" height="180" loading="lazy"><span class="cp-11">연운통보</span><span class="cp-12">10<i class="rs-cm">,</i>000</span></li>
           </ul>
         </article>
         <article class="cp-4">
           <div class="cp-5">
             <div class="ms-40" aria-hidden="true"></div>
             <div class="ms-41" aria-hidden="true"></div>
-            <span class="ms-31">3회차 지급</span>
-            <div class="cp-6"><h4 class="cp-7">3회차 쿠폰</h4></div>
+            <div class="cp-6"><h4 class="cp-7">참여 3일차 쿠폰</h4></div>
           </div>
           <ul class="cp-9">
             <li><img class="cp-10" src="assets/web/i_jmo.webp" alt="" width="173" height="180" loading="lazy"><span class="cp-11">장명옥</span><span class="cp-12">400</span></li>
@@ -734,7 +793,7 @@ button{font-family:inherit}
             <li><img class="cp-10" src="assets/web/i_jin.webp" alt="" width="173" height="180" loading="lazy"><span class="cp-11">진옥</span><span class="cp-12">20</span></li>
             <li><img class="cp-10" src="assets/web/i_chim.webp" alt="" width="173" height="180" loading="lazy"><span class="cp-11">침중산</span><span class="cp-12">1</span></li>
             <li><img class="cp-10" src="assets/web/i_yeom.webp" alt="" width="173" height="180" loading="lazy"><span class="cp-11">염색분말</span><span class="cp-12">4</span></li>
-            <li><img class="cp-10" src="assets/web/i_tong.webp" alt="" width="173" height="180" loading="lazy"><span class="cp-11">연운통보</span><span class="cp-12">10,000</span></li>
+            <li><img class="cp-10" src="assets/web/i_tong.webp" alt="" width="173" height="180" loading="lazy"><span class="cp-11">연운통보</span><span class="cp-12">10<i class="rs-cm">,</i>000</span></li>
           </ul>
         </article>
       </div>
@@ -822,7 +881,7 @@ button{font-family:inherit}
     <div class="sec-head ms-15">
       <span class="ht-3"><span class="ht-4"></span><span class="ms-18">COUPON</span><span class="ht-5"></span></span>
       <h2 class="ht-6">쿠폰 등록 방법</h2>
-      <p class="cu-date"><span>쿠폰 유효기간</span><strong>2026년 12월 23일 ~ 2027년 2월 14일</strong></p>
+      <p class="cu-date"><span>쿠폰 유효기간</span><strong><span class="cu-nb">2026년 12월 23일 ~</span> <span class="cu-nb">2027년 2월 14일 23:59:59</span></strong></p>
     </div>
     <div class="ht-8">
       <article class="ht-9">
@@ -853,7 +912,16 @@ button{font-family:inherit}
         <p class="ht-18">보상 교환 창에 쿠폰 코드를<br>입력한 뒤 확인을 눌러 주세요.</p>
       </article>
     </div>
-    <p class="cu-note"><strong>유의사항</strong>쿠폰은 계정당 1회만 등록 가능합니다.</p>
+    <div class="cu-note">
+      <h3 class="nt-4">
+        <svg class="nt-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7.5v5.5M12 16.5v.1"></path></svg>
+        유의사항
+      </h3>
+      <ul class="nt-6">
+        <li class="nt-7"><span class="nt-8">·</span><span><span class="cu-nb">2027년 2월 14일 23:59:59</span>까지<span class="mo-only"><br></span> 쿠폰 등록 및 아이템 수령을 모두 완료해야 합니다.</span></li>
+        <li class="nt-7"><span class="nt-8">·</span><span>쿠폰은 계정당 1회만 등록 가능합니다.</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 </div>
@@ -946,8 +1014,7 @@ jQuery(function($){
   var groups=[
     $('section .sec-head'),
     $('#mission .mission-card'),
-    $('#mission .mission-card').parent().next(),
-    $('#mission .rw-2'),
+    $('#mission .rs-sum'),
     $('#coupon .cp-4'),
     $('#howto article'),
     $('#mileage > div > div').eq(1),
